@@ -1,0 +1,5 @@
+Terms in the positive series: 512
+Terms for each arctangent before bracketing: 64
+Lower 2.498348127732516536096773752365
+Upper 2.498348127732516536096773752366
+Interval width: 1/1000000000000000000000000000000
