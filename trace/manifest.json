@@ -1,0 +1,53 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91633",
+  "models": [
+    "OpenAI GPT-6 via Codex"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T12:41:05Z",
+  "ended": "2026-12-31T12:47:03Z",
+  "events": 93,
+  "events_with_time": 93,
+  "complete": false,
+  "omitted": [
+    "Selected PC-91633 work from 2026-12-31, 12:39–12:55 UTC. The record includes literature and issue lookups, exploratory calculations, successive proof drafts and checks. Unrelated work, inherited history, account operations, submission and publication steps are omitted.",
+    "Only outward assistant messages and project tool calls and results are included. User messages, private material, agent coordination and internal instructions are excluded. No missing event was reconstructed.",
+    "Long source texts, search results, repeated file reads and mixed commands are excerpted. Some source lookups show only a title or a link. Events with excerpts or redactions are marked truncated. Helper calls refer to the original runtime and are not standalone commands.",
+    "Agent and call identifiers are aliases. To protect other work, the source hashes and counts refer to the four redacted project streams. Recompute each by concatenating the exact UTF-8 lines of session.jsonl for its agent in order, including LF. The original private files are excluded.",
+    "Times use UTC to the second. Timestamps in command output may use UTC+8. Line endings were normalized."
+  ],
+  "removed": {
+    "excerpted records": 29,
+    "runtime identifier": 11,
+    "byline and affiliation": 2,
+    "helper setup referring to another project": 1,
+    "workspace path": 14,
+    "runtime metadata": 1,
+    "dependency path": 3
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "file": "main.jsonl",
+      "sha256": "b1be001de78bef75f76230da8a18d57aa8d72374c21bc968035633ebbe166068",
+      "records": 39
+    },
+    {
+      "file": "agent-1.jsonl",
+      "sha256": "8cadd3d07d02a5d2aa28a871c0631ab9e2353ea21df2a1c24b5b9737707e76d3",
+      "records": 15
+    },
+    {
+      "file": "agent-2.jsonl",
+      "sha256": "340cd1f721d23bb29511cd1e28a55351e176f17fe4168fc66c928e7b4f9e6541",
+      "records": 25
+    },
+    {
+      "file": "agent-3.jsonl",
+      "sha256": "36ed3a74868d592e9314cec8e5071b15f1d6290d011f698debf9f7a97d73589e",
+      "records": 14
+    }
+  ]
+}
